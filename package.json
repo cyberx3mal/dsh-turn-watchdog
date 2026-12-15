@@ -1,0 +1,41 @@
+{
+  "name": "@local/turn-watchdog",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "description": "Cancels a DeepSeek Harness turn whose tool call hangs and shows a banner explaining why the turn was stopped.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "watchdog",
+    "sessions"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/pending.test.js && node test/cancel.test.js && node test/route.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

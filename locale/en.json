@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Turn watchdog",
+    "description": "Cancels a turn whose tool call hangs and shows a banner explaining why the turn was stopped. The idle limit and polling period are configurable.",
+    "detail": "docs/DETAIL.md"
+  }
+}

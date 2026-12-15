@@ -1,0 +1,7 @@
+- insert:
+    - id: turn-watchdog
+      name: '@local/turn-watchdog'
+      config:
+        enabled: true
+        idleMinutes: 20
+        pollSeconds: 30
